@@ -68,6 +68,10 @@ const Testimonials: React.FC = () => {
             <img
               src={item.image}
               alt={item.name}
+              loading="lazy"
+              decoding="async"
+              width="320"
+              height="427"
               className="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/20 to-transparent"></div>

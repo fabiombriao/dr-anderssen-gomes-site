@@ -5,9 +5,10 @@ const Hero: React.FC = () => {
   return (
     <section className="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden">
       <div className="absolute inset-0 z-0">
-        <img 
-          src="https://lh3.googleusercontent.com/aida-public/AB6AXuBNBXv1uiTZw-wfnUvF6kyFO6P1CjuGse0DvYFSrMsiRI_5KYuled4rGvb9beAdffs-iLVbc5a91lgv-Bq7irCMU0ZDF4znRzd3-7Jz3eMJGipGjVd8J1osIFLMnezN2cOAnovGbFyE-tlh8k7ZtK7gUov_eqWA4VEHh49w98dBGWo9fUD39gsidUtyP2-AYlWC7rTvnHQfcS0S_Lxe4vZpA50YRkfHR6aFxZRxmg5M7PRftFxI6h6y8QFJjfPBkWkMuDtLKJXNuvN1" 
-          alt="Medical abstract background" 
+        <img
+          src="/Hero.png"
+          alt="Medical abstract background"
+          fetchPriority="high"
           className="w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-primary/80 mix-blend-multiply"></div>
