@@ -1,29 +1,24 @@
 import React from 'react';
+import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import Header from './components/Header';
-import Hero from './components/Hero';
-import StatsBar from './components/StatsBar';
-import Testimonials from './components/Testimonials';
-import About from './components/About';
-import Method from './components/Method';
-import Technology from './components/Technology';
-import Journey from './components/Journey';
 import Footer from './components/Footer';
+import Home from './components/Home';
+import PrivacyPolicy from './components/PrivacyPolicy';
+import TermsOfUse from './components/TermsOfUse';
 
 const App: React.FC = () => {
   return (
-    <div className="w-full overflow-x-hidden">
-      <Header />
-      <main>
-        <Hero />
-        <StatsBar />
-        <Testimonials />
-        <About />
-        <Method />
-        <Technology />
-        <Journey />
-      </main>
-      <Footer />
-    </div>
+    <Router>
+      <div className="w-full overflow-x-hidden relative">
+        <Header />
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/politicas-de-privacidade" element={<PrivacyPolicy />} />
+          <Route path="/termos-de-uso" element={<TermsOfUse />} />
+        </Routes>
+        <Footer />
+      </div>
+    </Router>
   );
 };
 

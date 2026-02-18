@@ -1,9 +1,12 @@
 import React, { useState, useEffect } from 'react';
 import { Eye, Menu, X } from 'lucide-react';
+import { Link, useLocation } from 'react-router-dom';
 
 const Header: React.FC = () => {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const location = useLocation();
+  const isHome = location.pathname === '/';
 
   useEffect(() => {
     const handleScroll = () => {
@@ -29,7 +32,7 @@ const Header: React.FC = () => {
         }`}
     >
       <div className="container mx-auto px-6 flex justify-between items-center">
-        <div className="flex items-center gap-2">
+        <Link to="/" className="flex items-center gap-2">
           <Eye className={`w-8 h-8 ${isScrolled ? 'text-primary' : 'text-accent-gold'}`} />
           <div>
             <h1 className={`font-serif text-2xl font-bold tracking-tight leading-none ${isScrolled ? 'text-primary' : 'text-white drop-shadow-md'}`}>
@@ -39,14 +42,14 @@ const Header: React.FC = () => {
               Oftalmologia Premium
             </p>
           </div>
-        </div>
+        </Link>
 
         {/* Desktop Nav */}
         <nav className="hidden md:flex items-center gap-8">
           {navLinks.map((link) => (
             <a
               key={link.name}
-              href={link.href}
+              href={isHome ? link.href : `/${link.href}`}
               className={`text-sm font-medium transition-colors ${isScrolled
                   ? 'text-gray-600 hover:text-primary'
                   : 'text-white/90 hover:text-white drop-shadow-md hover:drop-shadow-lg'
@@ -79,7 +82,7 @@ const Header: React.FC = () => {
           {navLinks.map((link) => (
             <a
               key={link.name}
-              href={link.href}
+              href={isHome ? link.href : `/${link.href}`}
               className="text-base font-medium text-gray-800 hover:text-accent-gold py-2 border-b border-gray-50"
               onClick={() => setIsMobileMenuOpen(false)}
             >

@@ -1,5 +1,6 @@
 import React from 'react';
 import { Eye, MapPin, Phone, ArrowRight } from 'lucide-react';
+import { Link } from 'react-router-dom';
 
 const Footer: React.FC = () => {
   return (
@@ -133,8 +134,8 @@ const Footer: React.FC = () => {
         <div className="border-t border-white/10 mt-16 pt-8 flex flex-col md:flex-row justify-between items-center text-xs text-gray-500">
           <p>&copy; 2023 Dr. Anderssen Gomes. CRM 123456. Todos os direitos reservados.</p>
           <div className="flex gap-4 mt-4 md:mt-0">
-            <a href="#" className="hover:text-white transition-colors">Privacidade</a>
-            <a href="#" className="hover:text-white transition-colors">Termos</a>
+            <Link to="/politicas-de-privacidade" className="hover:text-white transition-colors">Políticas de Privacidade</Link>
+            <Link to="/termos-de-uso" className="hover:text-white transition-colors">Termos de uso</Link>
           </div>
         </div>
       </div>
