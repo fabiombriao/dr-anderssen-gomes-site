@@ -37,7 +37,7 @@ const Hero: React.FC = () => {
             </div>
             <h3 className="font-serif text-2xl text-white mb-2">Miopia & Astigmatismo</h3>
             <p className="text-gray-300 text-sm mb-6 font-light">
-              Correção laser personalizada para quem busca independência dos óculos e lentes de contato.
+              Correção com Laser Personalizado para quem busca independência dos óculos e lentes de contato.
             </p>
             <div className="flex items-center text-accent-gold text-sm font-semibold uppercase tracking-wide group-hover:translate-x-2 transition-transform">
               Saiba mais <ArrowRight className="w-4 h-4 ml-1" />
