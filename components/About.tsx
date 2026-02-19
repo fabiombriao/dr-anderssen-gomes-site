@@ -37,7 +37,7 @@ const About: React.FC = () => {
               {[
                 "Membro Titular do Conselho Brasileiro de Oftalmologia (CBO)",
                 "Especialista em Catarata e Cirurgia Refrativa",
-                "Preceptor de Residência Médica"
+                "Professor Acadêmico."
               ].map((item, idx) => (
                 <li key={idx} className="flex items-center gap-4 group">
                   <span className="w-10 h-10 rounded-full bg-accent-gold/10 flex items-center justify-center text-accent-gold group-hover:bg-accent-gold group-hover:text-white transition-colors duration-300">

@@ -6,15 +6,15 @@ const Method: React.FC = () => {
     <section className="py-24 bg-white" id="metodo">
       <div className="container mx-auto px-6">
         <div className="flex flex-col lg:flex-row items-center gap-16">
-          
+
           <div className="lg:w-1/2 space-y-8">
             <div className="inline-block border-l-4 border-accent-gold pl-4">
               <h4 className="text-accent-gold font-bold uppercase tracking-widest text-sm mb-2">Nossa Filosofia</h4>
-              <h2 className="font-serif text-4xl lg:text-5xl text-primary font-medium leading-tight">Método Visão Livre</h2>
+              <h2 className="font-serif text-4xl lg:text-5xl text-primary font-medium leading-tight">Visão Livre</h2>
             </div>
-            
+
             <p className="text-gray-600 text-lg leading-relaxed font-light">
-              Acreditamos que a oftalmologia de alto nível vai muito além da cirurgia. O <strong className="text-primary font-semibold">Método Visão Livre</strong> é uma abordagem holística que integra diagnóstico de ultra-precisão, planejamento cirúrgico personalizado e um acompanhamento pós-operatório VIP.
+              Acreditamos que a oftalmologia de alto nível vai muito além da cirurgia. O <strong className="text-primary font-semibold">Visão Livre</strong> é uma abordagem holística que integra diagnóstico de ultra-precisão, planejamento cirúrgico personalizado e um acompanhamento pós-operatório VIP.
             </p>
 
             <ul className="space-y-4 mt-6">
@@ -43,9 +43,9 @@ const Method: React.FC = () => {
 
           <div className="lg:w-1/2 relative">
             <div className="relative rounded-2xl overflow-hidden shadow-2xl">
-              <img 
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCj4KuqyG9H_QbCpl2iVPjCWV-6-vbYK9PDeVu2R_X_oQ-UTasUYR4NW4fxpLUn2Y7fxjfbysIiVke4SYEJeLCDSKetx-YD_461B7MHP5cl4BU4NToA7ct4hhBqsfP-ijcZ5sggu5O0B8XxmsPStHjLGqDNv4gUlBx3knaPw7MEb2I_vMeds7m2MuGrDWuF6Djpyi-kSHt3FPHFWKUZX42ImCiaoalhhbTQUbVvXleBHem1Cq6kwQsVK-vWfsSeep4SBN-HwwRMz_41" 
-                alt="Happy older patient" 
+              <img
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCj4KuqyG9H_QbCpl2iVPjCWV-6-vbYK9PDeVu2R_X_oQ-UTasUYR4NW4fxpLUn2Y7fxjfbysIiVke4SYEJeLCDSKetx-YD_461B7MHP5cl4BU4NToA7ct4hhBqsfP-ijcZ5sggu5O0B8XxmsPStHjLGqDNv4gUlBx3knaPw7MEb2I_vMeds7m2MuGrDWuF6Djpyi-kSHt3FPHFWKUZX42ImCiaoalhhbTQUbVvXleBHem1Cq6kwQsVK-vWfsSeep4SBN-HwwRMz_41"
+                alt="Happy older patient"
                 className="w-full h-auto object-cover transform hover:scale-105 transition-transform duration-700"
               />
               <div className="absolute bottom-8 left-8 bg-white/95 backdrop-blur shadow-lg rounded-lg p-4 max-w-xs border-l-4 border-accent-gold">

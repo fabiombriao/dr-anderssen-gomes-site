@@ -19,7 +19,7 @@ const Header: React.FC = () => {
   const navLinks = [
     { name: 'O Especialista', href: '#sobre' },
     { name: 'Histórias', href: '#depoimentos' },
-    { name: 'Método Visão Livre', href: '#metodo' },
+    { name: 'Visão Livre', href: '#metodo' },
     { name: 'Tecnologia', href: '#tecnologia' },
     { name: 'Sua Jornada', href: '#jornada' },
   ];
@@ -27,8 +27,8 @@ const Header: React.FC = () => {
   return (
     <header
       className={`fixed w-full z-50 transition-all duration-300 ${isScrolled
-          ? 'bg-white/95 backdrop-blur-md shadow-sm border-b border-gray-100 py-3 text-primary'
-          : 'bg-gradient-to-b from-black/60 to-transparent py-6 text-white'
+        ? 'bg-white/95 backdrop-blur-md shadow-sm border-b border-gray-100 py-3 text-primary'
+        : 'bg-gradient-to-b from-black/60 to-transparent py-6 text-white'
         }`}
     >
       <div className="container mx-auto px-6 flex justify-between items-center">
@@ -51,8 +51,8 @@ const Header: React.FC = () => {
               key={link.name}
               href={isHome ? link.href : `/${link.href}`}
               className={`text-sm font-medium transition-colors ${isScrolled
-                  ? 'text-gray-600 hover:text-primary'
-                  : 'text-white/90 hover:text-white drop-shadow-md hover:drop-shadow-lg'
+                ? 'text-gray-600 hover:text-primary'
+                : 'text-white/90 hover:text-white drop-shadow-md hover:drop-shadow-lg'
                 }`}
             >
               {link.name}
