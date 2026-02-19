@@ -30,7 +30,7 @@ const About: React.FC = () => {
             </div>
 
             <p className="text-gray-600 text-lg leading-relaxed font-light">
-              Com uma trajetória marcada pela excelência acadêmica e prática clínica rigorosa, o Dr. Anderssen Gomes combina a precisão técnica da microcirurgia com um olhar humano e acolhedor. Formado pela Universidade Católica de Pelotas (UCPel), especializou-se no renomado Hospital São Padre Bento e aprofundou seus conhecimentos através de Fellowships internacionais.
+              Com uma trajetória marcada pela excelência acadêmica e prática clínica rigorosa, o Dr. Anderssen Gomes combina a precisão técnica da microcirurgia com um olhar humano e acolhedor. Formado pela Universidade Católica de Pelotas (UCPel), especializou-se no renomado Hospital São Padre Bento e aprofundou seus conhecimentos através de Fellowships.
             </p>
 
             <ul className="space-y-4">
