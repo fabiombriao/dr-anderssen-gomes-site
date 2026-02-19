@@ -6,28 +6,28 @@ const testimonialsData = [
     image: "/senhora1.jfif",
     tag: "Miopia Laser",
     quote: "A sensação de acordar e enxergar o relógio é indescritível.",
-    name: "Carla Mendes",
+    name: "Dilamar Nunes",
     age: "28 anos"
   },
   {
     image: "/@helenalimasr.jfif",
-    tag: "Catarata Premium",
-    quote: "Voltei a dirigir à noite com total segurança. Gratidão Dr. Anderssen.",
-    name: "Ricardo Silva",
-    age: "55 anos"
+    tag: "Astigmatismo",
+    quote: "Estou enxergando tudo como se nunca tivesse precisado de óculos. Qualidade de vida!",
+    name: "Helena Ramos",
+    age: "32 anos"
   },
   {
     image: "/@pedrogomes_.jfif",
-    tag: "Astigmatismo",
-    quote: "Praticar esportes sem medo da lente cair é a verdadeira liberdade.",
-    name: "Fernanda Lima",
+    tag: "7 graus de miopia",
+    quote: "Mudou completamente minha qualidade de vida e não estou mais dependente de óculos.",
+    name: "Pedro Gomes",
     age: "32 anos"
   },
   {
     image: "/senhora2.jfif",
     tag: "Presbiopia",
     quote: "A leitura voltou a ser um prazer, não um esforço.",
-    name: "Jorge Alencar",
+    name: "Dona Leda",
     age: "61 anos"
   }
 ];
