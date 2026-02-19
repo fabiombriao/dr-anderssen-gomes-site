@@ -31,6 +31,8 @@ const Footer: React.FC = () => {
                 <div>
                   <h5 className="font-bold text-white">Telefone</h5>
                   <p className="text-gray-400 text-sm">(53) 9 9952-9707</p>
+                  <h5 className="font-bold text-white">CRM</h5>
+                  <p className="text-gray-400 text-sm">39878</p>
                 </div>
               </div>
             </div>

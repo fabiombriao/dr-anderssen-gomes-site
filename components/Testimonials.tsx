@@ -4,17 +4,17 @@ import { ArrowLeft, ArrowRight } from 'lucide-react';
 const testimonialsData = [
   {
     image: "/senhora1.jfif",
-    tag: "Miopia Laser",
-    quote: "A sensação de acordar e enxergar o relógio é indescritível.",
+    tag: "Troca de Cristalino",
+    quote: "Estou enxergando como nunca!",
     name: "Dilamar Nunes",
-    age: "28 anos"
+    age: ""
   },
   {
     image: "/@helenalimasr.jfif",
     tag: "Astigmatismo",
     quote: "Estou enxergando tudo como se nunca tivesse precisado de óculos. Qualidade de vida!",
     name: "Helena Ramos",
-    age: "32 anos"
+    age: "26 anos"
   },
   {
     image: "/@pedrogomes_.jfif",
@@ -25,10 +25,10 @@ const testimonialsData = [
   },
   {
     image: "/senhora2.jfif",
-    tag: "Presbiopia",
-    quote: "A leitura voltou a ser um prazer, não um esforço.",
+    tag: "Catarata",
+    quote: "Consigo andar por tudo com a visão muito mais nítida",
     name: "Dona Leda",
-    age: "61 anos"
+    age: ""
   }
 ];
 
