@@ -1,5 +1,5 @@
 import React from 'react';
-import { Eye, Phone, ArrowRight } from 'lucide-react';
+import { Eye, Phone, BadgeCheck, ArrowRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
 const Footer: React.FC = () => {
@@ -31,6 +31,13 @@ const Footer: React.FC = () => {
                 <div>
                   <h5 className="font-bold text-white">Telefone</h5>
                   <p className="text-gray-400 text-sm">(53) 9 9952-9707</p>
+                </div>
+              </div>
+              <div className="flex items-center gap-4">
+                <div className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center text-accent-gold">
+                  <BadgeCheck className="w-5 h-5" />
+                </div>
+                <div>
                   <h5 className="font-bold text-white">CRM</h5>
                   <p className="text-gray-400 text-sm">39878</p>
                 </div>
