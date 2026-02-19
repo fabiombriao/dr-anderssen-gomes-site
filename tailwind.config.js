@@ -9,10 +9,10 @@ export default {
     theme: {
         extend: {
             colors: {
-                "primary": "#0a2642",
+                "primary": "#66280a",
                 "accent-gold": "#D4AF37",
                 "background-light": "#f6f7f8",
-                "background-dark": "#111921",
+                "background-dark": "#66280a",
             },
             fontFamily: {
                 "display": ["Manrope", "sans-serif"],
