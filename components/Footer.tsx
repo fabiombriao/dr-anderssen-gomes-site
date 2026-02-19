@@ -1,5 +1,5 @@
 import React from 'react';
-import { Eye, MapPin, Phone, ArrowRight } from 'lucide-react';
+import { Eye, Phone, ArrowRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
 const Footer: React.FC = () => {
@@ -26,20 +26,11 @@ const Footer: React.FC = () => {
             <div className="space-y-4">
               <div className="flex items-center gap-4">
                 <div className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center text-accent-gold">
-                  <MapPin className="w-5 h-5" />
-                </div>
-                <div>
-                  <h5 className="font-bold text-white">Clínica Royal Vision</h5>
-                  <p className="text-gray-400 text-sm">Av. Paulista, 1230 - CJ 1502, São Paulo</p>
-                </div>
-              </div>
-              <div className="flex items-center gap-4">
-                <div className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center text-accent-gold">
                   <Phone className="w-5 h-5" />
                 </div>
                 <div>
                   <h5 className="font-bold text-white">Telefone</h5>
-                  <p className="text-gray-400 text-sm">(11) 99999-8888</p>
+                  <p className="text-gray-400 text-sm">(53) 9 9952-9707</p>
                 </div>
               </div>
             </div>
@@ -132,7 +123,7 @@ const Footer: React.FC = () => {
         </div>
 
         <div className="border-t border-white/10 mt-16 pt-8 flex flex-col md:flex-row justify-between items-center text-xs text-gray-500">
-          <p>&copy; 2023 Dr. Anderssen Gomes. CRM 123456. Todos os direitos reservados.</p>
+          <p>&copy; 2025 Dr. Anderssen Gomes. CRM 39878. Todos os direitos reservados.</p>
           <div className="flex gap-4 mt-4 md:mt-0">
             <Link to="/politicas-de-privacidade" className="hover:text-white transition-colors">Políticas de Privacidade</Link>
             <Link to="/termos-de-uso" className="hover:text-white transition-colors">Termos de uso</Link>

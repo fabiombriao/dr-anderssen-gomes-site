@@ -11,7 +11,7 @@ const Journey: React.FC = () => {
     {
       icon: Wand2,
       title: "2. Transformação",
-      desc: "O procedimento é rápido, indolor e realizado em nossa suíte cirúrgica equipada com tecnologia alemã."
+      desc: "Rápido, indolor, com anestesia tópica e utilizando Laser de Alta Precisão."
     },
     {
       icon: Star,
@@ -31,7 +31,7 @@ const Journey: React.FC = () => {
         <div className="relative">
           {/* Connecting line for desktop */}
           <div className="hidden md:block absolute top-10 left-0 w-full h-0.5 bg-gray-100 z-0"></div>
-          
+
           <div className="grid md:grid-cols-3 gap-12 relative z-10">
             {steps.map((step, idx) => (
               <div key={idx} className="flex flex-col items-center text-center group bg-white pt-4">
