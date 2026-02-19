@@ -32,11 +32,11 @@ const Header: React.FC = () => {
         }`}
     >
       <div className="container mx-auto px-6 flex justify-between items-center">
-        <Link to="/" className="flex items-center">
+        <Link to="/" className="flex items-center h-16 overflow-visible">
           <img
             src="/Logo Dr Anderssen.png"
             alt="Dr. Anderssen Gomes - Oftalmologista"
-            className={`h-[10.5rem] w-auto object-contain transition-all duration-300 ${isScrolled ? '' : 'brightness-0 invert drop-shadow-md'}`}
+            className={`h-16 w-auto object-contain origin-left scale-[2.6] transition-all duration-300 ${isScrolled ? '' : 'brightness-0 invert drop-shadow-md'}`}
           />
         </Link>
 
