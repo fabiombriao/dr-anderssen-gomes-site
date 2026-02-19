@@ -1,5 +1,5 @@
 import React from 'react';
-import { Aperture, Flower2, ArrowRight, ChevronDown } from 'lucide-react';
+import { Aperture, Flower2, Eye, ScanEye, ArrowRight, ChevronDown } from 'lucide-react';
 
 const Hero: React.FC = () => {
   return (
@@ -29,7 +29,7 @@ const Hero: React.FC = () => {
           </p>
         </div>
 
-        <div className="grid md:grid-cols-2 gap-6 max-w-4xl mx-auto">
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 max-w-6xl mx-auto">
           {/* Card 1 */}
           <div className="group relative bg-white/5 backdrop-blur-md border border-white/10 rounded-xl p-8 hover:bg-white/10 transition-all duration-500 cursor-pointer overflow-hidden">
             <div className="absolute top-0 right-0 p-4 opacity-20 group-hover:opacity-40 transition-opacity">
@@ -52,6 +52,34 @@ const Hero: React.FC = () => {
             <h3 className="font-serif text-2xl text-white mb-2">Troca de Cristalino & Presbiopia</h3>
             <p className="text-gray-300 text-sm mb-6 font-light">
               Restaure sua visão e qualidade de vida com lentes intraoculares premium de alta tecnologia.
+            </p>
+            <div className="flex items-center text-accent-gold text-sm font-semibold uppercase tracking-wide group-hover:translate-x-2 transition-transform">
+              Saiba mais <ArrowRight className="w-4 h-4 ml-1" />
+            </div>
+          </div>
+
+          {/* Card 3 */}
+          <div className="group relative bg-white/5 backdrop-blur-md border border-white/10 rounded-xl p-8 hover:bg-white/10 transition-all duration-500 cursor-pointer overflow-hidden">
+            <div className="absolute top-0 right-0 p-4 opacity-20 group-hover:opacity-40 transition-opacity">
+              <Eye className="text-white w-16 h-16" strokeWidth={1} />
+            </div>
+            <h3 className="font-serif text-2xl text-white mb-2">Catarata</h3>
+            <p className="text-gray-300 text-sm mb-6 font-light">
+              Cirurgia segura e precisa para restaurar a transparência do cristalino e recuperar a nitidez visual.
+            </p>
+            <div className="flex items-center text-accent-gold text-sm font-semibold uppercase tracking-wide group-hover:translate-x-2 transition-transform">
+              Saiba mais <ArrowRight className="w-4 h-4 ml-1" />
+            </div>
+          </div>
+
+          {/* Card 4 */}
+          <div className="group relative bg-white/5 backdrop-blur-md border border-white/10 rounded-xl p-8 hover:bg-white/10 transition-all duration-500 cursor-pointer overflow-hidden">
+            <div className="absolute top-0 right-0 p-4 opacity-20 group-hover:opacity-40 transition-opacity">
+              <ScanEye className="text-white w-16 h-16" strokeWidth={1} />
+            </div>
+            <h3 className="font-serif text-2xl text-white mb-2">Hipermetropia</h3>
+            <p className="text-gray-300 text-sm mb-6 font-light">
+              Corrija a dificuldade de enxergar de perto com tratamentos modernos e personalizados para cada caso.
             </p>
             <div className="flex items-center text-accent-gold text-sm font-semibold uppercase tracking-wide group-hover:translate-x-2 transition-transform">
               Saiba mais <ArrowRight className="w-4 h-4 ml-1" />
