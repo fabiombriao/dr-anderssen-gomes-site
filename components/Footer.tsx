@@ -16,7 +16,7 @@ const Footer: React.FC = () => {
                 <img
                   src="/Logo Dr Anderssen.png"
                   alt="Dr. Anderssen Gomes - Oftalmologista"
-                  className="h-16 w-auto object-contain brightness-0 invert"
+                  className="h-48 w-auto object-contain brightness-0 invert"
                 />
               </div>
               <p className="text-gray-400 text-lg leading-relaxed max-w-md">

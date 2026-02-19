@@ -36,7 +36,7 @@ const Header: React.FC = () => {
           <img
             src="/Logo Dr Anderssen.png"
             alt="Dr. Anderssen Gomes - Oftalmologista"
-            className={`h-14 w-auto object-contain transition-all duration-300 ${isScrolled ? '' : 'brightness-0 invert drop-shadow-md'}`}
+            className={`h-[10.5rem] w-auto object-contain transition-all duration-300 ${isScrolled ? '' : 'brightness-0 invert drop-shadow-md'}`}
           />
         </Link>
 
