@@ -1,5 +1,5 @@
 import React from 'react';
-import { Eye, Phone, BadgeCheck, ArrowRight } from 'lucide-react';
+import { Phone, BadgeCheck, ArrowRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
 const Footer: React.FC = () => {
@@ -13,10 +13,11 @@ const Footer: React.FC = () => {
           <div className="space-y-8">
             <div>
               <div className="flex items-center gap-2 mb-6">
-                <Eye className="text-white w-10 h-10" />
-                <div>
-                  <h2 className="font-serif text-3xl font-bold text-white tracking-tight">Dr. Anderssen Gomes</h2>
-                </div>
+                <img
+                  src="/Logo Dr Anderssen.png"
+                  alt="Dr. Anderssen Gomes - Oftalmologista"
+                  className="h-16 w-auto object-contain brightness-0 invert"
+                />
               </div>
               <p className="text-gray-400 text-lg leading-relaxed max-w-md">
                 Dê o primeiro passo para uma vida sem limitações. Nossa equipe entrará em contato para uma pré-análise do seu caso.
@@ -40,6 +41,15 @@ const Footer: React.FC = () => {
                 <div>
                   <h5 className="font-bold text-white">CRM</h5>
                   <p className="text-gray-400 text-sm">39878</p>
+                </div>
+              </div>
+              <div className="flex items-center gap-4">
+                <div className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center text-accent-gold">
+                  <BadgeCheck className="w-5 h-5" />
+                </div>
+                <div>
+                  <h5 className="font-bold text-white">RQE</h5>
+                  <p className="text-gray-400 text-sm">39726</p>
                 </div>
               </div>
             </div>
@@ -115,6 +125,8 @@ const Footer: React.FC = () => {
                   <option value="miopia">Cirurgia de Miopia/Astigmatismo</option>
                   <option value="catarata">Cirurgia de Catarata</option>
                   <option value="checkup">Check-up Geral</option>
+                  <option value="hipermetropia">Hipermetropia</option>
+                  <option value="troca_de_cristalino">Troca de Cristalino</option>
                 </select>
               </div>
 

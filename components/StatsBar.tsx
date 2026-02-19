@@ -3,8 +3,8 @@ import { ShieldCheck, GraduationCap, Eye, Award } from 'lucide-react';
 
 const StatsBar: React.FC = () => {
   const stats = [
-    { icon: ShieldCheck, label: "Membro CBO" },
-    { icon: GraduationCap, label: "Formação UCPel" },
+    { icon: ShieldCheck, label: "Membro do Conselho Brasileiro de Oftalmologia" },
+    { icon: GraduationCap, label: "Fellowship em Cirurgia Refrativa e Catarata" },
     { icon: Eye, label: "+5000 Procedimentos" },
     { icon: Award, label: "Tecnologia Alemã" },
   ];

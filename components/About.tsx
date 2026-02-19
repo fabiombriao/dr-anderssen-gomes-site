@@ -26,11 +26,11 @@ const About: React.FC = () => {
             <div className="inline-block border-l-4 border-accent-gold pl-4">
               <h4 className="text-accent-gold font-bold uppercase tracking-widest text-sm mb-2">Sobre o Especialista</h4>
               <h2 className="font-serif text-4xl lg:text-5xl text-primary font-medium leading-tight mb-2">Mente Acadêmica. <br />Mãos de Cirurgião.</h2>
-              <p className="text-accent-gold font-serif italic text-xl">Professor de Oftalmologia na UCPel</p>
+              <p className="text-accent-gold font-serif italic text-xl">Professor Coordenador da disciplina de Oftalmologia na UCPel</p>
             </div>
 
             <p className="text-gray-600 text-lg leading-relaxed font-light">
-              Com uma trajetória marcada pela excelência acadêmica e prática clínica rigorosa, o Dr. Anderssen Gomes combina a precisão técnica da microcirurgia com um olhar humano e acolhedor. Formado pela Universidade Católica de Pelotas (UCPel), especializou-se no renomado Hospital São Padre Bento e aprofundou seus conhecimentos através de Fellowships.
+              Com uma trajetória marcada pela excelência acadêmica e prática clínica rigorosa, o Dr. Anderssen Gomes combina a precisão técnica da microcirurgia com um olhar humano e acolhedor. Formado pela Universidade Católica de Pelotas (UCPel), especializou-se no renomado Hospital Padre Bento No Hospital Padre Bento , em São Paulo. E aprofundou seu conhecimento no mundo das cirurgias de correção de grau, realizou a Fellowship em Cirurgia Refrativa e também em cirurgia de Catarata.
             </p>
 
             <ul className="space-y-4">

@@ -49,7 +49,7 @@ const Hero: React.FC = () => {
             <div className="absolute top-0 right-0 p-4 opacity-20 group-hover:opacity-40 transition-opacity">
               <Flower2 className="text-white w-16 h-16" strokeWidth={1} />
             </div>
-            <h3 className="font-serif text-2xl text-white mb-2">Catarata & Presbiopia</h3>
+            <h3 className="font-serif text-2xl text-white mb-2">Troca de Cristalino & Presbiopia</h3>
             <p className="text-gray-300 text-sm mb-6 font-light">
               Restaure sua visão e qualidade de vida com lentes intraoculares premium de alta tecnologia.
             </p>

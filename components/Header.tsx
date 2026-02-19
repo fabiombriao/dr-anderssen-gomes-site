@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Eye, Menu, X } from 'lucide-react';
+import { Menu, X } from 'lucide-react';
 import { Link, useLocation } from 'react-router-dom';
 
 const Header: React.FC = () => {
@@ -32,16 +32,12 @@ const Header: React.FC = () => {
         }`}
     >
       <div className="container mx-auto px-6 flex justify-between items-center">
-        <Link to="/" className="flex items-center gap-2">
-          <Eye className={`w-8 h-8 ${isScrolled ? 'text-primary' : 'text-accent-gold'}`} />
-          <div>
-            <h1 className={`font-serif text-2xl font-bold tracking-tight leading-none ${isScrolled ? 'text-primary' : 'text-white drop-shadow-md'}`}>
-              Dr. Anderssen Gomes
-            </h1>
-            <p className={`text-[10px] uppercase tracking-[0.2em] font-medium ml-1 ${isScrolled ? 'text-gray-500' : 'text-gray-200 drop-shadow-sm'}`}>
-              Oftalmologia Premium
-            </p>
-          </div>
+        <Link to="/" className="flex items-center">
+          <img
+            src="/Logo Dr Anderssen.png"
+            alt="Dr. Anderssen Gomes - Oftalmologista"
+            className={`h-14 w-auto object-contain transition-all duration-300 ${isScrolled ? '' : 'brightness-0 invert drop-shadow-md'}`}
+          />
         </Link>
 
         {/* Desktop Nav */}
