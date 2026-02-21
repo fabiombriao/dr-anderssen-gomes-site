@@ -57,7 +57,7 @@ const Footer: React.FC = () => {
 
           <div className="bg-white rounded-2xl p-8 shadow-2xl">
             <h3 className="text-primary font-serif text-2xl font-bold mb-6">Solicitar Pré-Análise</h3>
-            <form className="space-y-4" onSubmit={(e) => {
+            <form id="form-contato" className="space-y-4" onSubmit={(e) => {
               e.preventDefault();
               const nameInput = document.getElementById('name') as HTMLInputElement;
               const phoneInput = document.getElementById('phone') as HTMLInputElement;

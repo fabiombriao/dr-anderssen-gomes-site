@@ -39,9 +39,9 @@ const Hero: React.FC = () => {
             <p className="text-gray-300 text-sm mb-6 font-light">
               Correção com Laser Personalizado para quem busca independência dos óculos e lentes de contato.
             </p>
-            <div className="flex items-center text-accent-gold text-sm font-semibold uppercase tracking-wide group-hover:translate-x-2 transition-transform">
+            <a href="#form-contato" className="flex items-center text-accent-gold text-sm font-semibold uppercase tracking-wide group-hover:translate-x-2 transition-transform">
               Saiba mais <ArrowRight className="w-4 h-4 ml-1" />
-            </div>
+            </a>
           </div>
 
           {/* Card 2 */}
@@ -53,9 +53,9 @@ const Hero: React.FC = () => {
             <p className="text-gray-300 text-sm mb-6 font-light">
               Restaure sua visão e qualidade de vida com lentes intraoculares premium de alta tecnologia.
             </p>
-            <div className="flex items-center text-accent-gold text-sm font-semibold uppercase tracking-wide group-hover:translate-x-2 transition-transform">
+            <a href="#form-contato" className="flex items-center text-accent-gold text-sm font-semibold uppercase tracking-wide group-hover:translate-x-2 transition-transform">
               Saiba mais <ArrowRight className="w-4 h-4 ml-1" />
-            </div>
+            </a>
           </div>
 
           {/* Card 3 */}
@@ -67,9 +67,9 @@ const Hero: React.FC = () => {
             <p className="text-gray-300 text-sm mb-6 font-light">
               Cirurgia segura e precisa para restaurar a transparência do cristalino e recuperar a nitidez visual.
             </p>
-            <div className="flex items-center text-accent-gold text-sm font-semibold uppercase tracking-wide group-hover:translate-x-2 transition-transform">
+            <a href="#form-contato" className="flex items-center text-accent-gold text-sm font-semibold uppercase tracking-wide group-hover:translate-x-2 transition-transform">
               Saiba mais <ArrowRight className="w-4 h-4 ml-1" />
-            </div>
+            </a>
           </div>
 
           {/* Card 4 */}
@@ -81,9 +81,9 @@ const Hero: React.FC = () => {
             <p className="text-gray-300 text-sm mb-6 font-light">
               Corrija a dificuldade de enxergar de perto com tratamentos modernos e personalizados para cada caso.
             </p>
-            <div className="flex items-center text-accent-gold text-sm font-semibold uppercase tracking-wide group-hover:translate-x-2 transition-transform">
+            <a href="#form-contato" className="flex items-center text-accent-gold text-sm font-semibold uppercase tracking-wide group-hover:translate-x-2 transition-transform">
               Saiba mais <ArrowRight className="w-4 h-4 ml-1" />
-            </div>
+            </a>
           </div>
         </div>
       </div>
