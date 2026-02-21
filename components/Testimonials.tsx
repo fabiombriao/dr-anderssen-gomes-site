@@ -6,7 +6,7 @@ const testimonialsData = [
     image: "/senhora1.jfif",
     tag: "Troca de Cristalino",
     quote: "Estou enxergando como nunca!",
-    name: "Dilamar Nunes",
+    name: "Dilamar Nunes"
     age: ""
   },
   {
@@ -27,7 +27,7 @@ const testimonialsData = [
     image: "/senhora2.jfif",
     tag: "Catarata",
     quote: "Consigo andar por tudo com a visão muito mais nítida",
-    name: "Dona Leda",
+    name: "Dona Leda"
     age: ""
   }
 ];
