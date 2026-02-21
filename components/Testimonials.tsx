@@ -6,7 +6,7 @@ const testimonialsData = [
     image: "/senhora1.jfif",
     tag: "Troca de Cristalino",
     quote: "Estou enxergando como nunca!",
-    name: "Dilamar Nunes"
+    name: "Dilamar Nunes",
     age: ""
   },
   {
@@ -27,7 +27,7 @@ const testimonialsData = [
     image: "/senhora2.jfif",
     tag: "Catarata",
     quote: "Consigo andar por tudo com a visão muito mais nítida",
-    name: "Dona Leda"
+    name: "Dona Leda",
     age: ""
   }
 ];
@@ -80,7 +80,7 @@ const Testimonials: React.FC = () => {
                 <span className="inline-block px-2 py-1 bg-accent-gold text-[10px] font-bold uppercase tracking-wider rounded text-white">{item.tag}</span>
               </div>
               <p className="font-serif italic text-lg leading-snug mb-3">"{item.quote}"</p>
-              <p className="text-xs font-bold uppercase tracking-wider opacity-80">{item.name}, {item.age}</p>
+              <p className="text-xs font-bold uppercase tracking-wider opacity-80">{item.age ? `${item.name}, ${item.age}` : item.name}</p>
             </div>
           </div>
         ))}
