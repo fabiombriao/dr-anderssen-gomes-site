@@ -22,13 +22,6 @@ const testimonialsData = [
     quote: "Mudou completamente minha qualidade de vida e não estou mais dependente de óculos.",
     name: "Pedro Gomes",
     age: "32 anos"
-  },
-  {
-    image: "/senhora2.jfif",
-    tag: "Catarata",
-    quote: "Consigo andar por tudo com a visão muito mais nítida",
-    name: "Dona Leda",
-    age: ""
   }
 ];
 
@@ -49,19 +42,21 @@ const Testimonials: React.FC = () => {
           <h3 className="text-accent-gold font-bold uppercase tracking-widest text-sm mb-2">Transformações Reais</h3>
           <h2 className="font-serif text-4xl text-primary font-medium">Histórias de quem vê o mundo novo</h2>
         </div>
-        <div className="hidden md:flex gap-2">
-          <button onClick={() => scroll('left')} className="w-12 h-12 rounded-full border border-gray-300 flex items-center justify-center text-gray-500 hover:bg-white hover:shadow-md transition-all">
-            <ArrowLeft className="w-5 h-5" />
-          </button>
-          <button onClick={() => scroll('right')} className="w-12 h-12 rounded-full bg-primary text-white flex items-center justify-center shadow-lg hover:bg-primary/90 transition-all">
-            <ArrowRight className="w-5 h-5" />
-          </button>
-        </div>
+        {testimonialsData.length > 3 && (
+          <div className="hidden md:flex gap-2">
+            <button onClick={() => scroll('left')} className="w-12 h-12 rounded-full border border-gray-300 flex items-center justify-center text-gray-500 hover:bg-white hover:shadow-md transition-all">
+              <ArrowLeft className="w-5 h-5" />
+            </button>
+            <button onClick={() => scroll('right')} className="w-12 h-12 rounded-full bg-primary text-white flex items-center justify-center shadow-lg hover:bg-primary/90 transition-all">
+              <ArrowRight className="w-5 h-5" />
+            </button>
+          </div>
+        )}
       </div>
 
       <div
         ref={scrollRef}
-        className="pl-6 md:pl-[max(1.5rem,calc((100vw-1280px)/2+1.5rem))] overflow-x-auto hide-scroll pb-10 flex gap-6 snap-x"
+        className="px-6 mx-auto w-full max-w-7xl overflow-x-auto hide-scroll pb-10 flex gap-6 snap-x justify-start md:justify-center"
       >
         {testimonialsData.map((item, idx) => (
           <div key={idx} className="snap-start shrink-0 w-[280px] md:w-[320px] relative aspect-[3/4] rounded-xl overflow-hidden group cursor-pointer shadow-lg hover:shadow-xl transition-all">

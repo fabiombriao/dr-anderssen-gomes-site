@@ -44,13 +44,13 @@ const Method: React.FC = () => {
           <div className="lg:w-1/2 relative">
             <div className="relative rounded-2xl overflow-hidden shadow-2xl">
               <img
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCj4KuqyG9H_QbCpl2iVPjCWV-6-vbYK9PDeVu2R_X_oQ-UTasUYR4NW4fxpLUn2Y7fxjfbysIiVke4SYEJeLCDSKetx-YD_461B7MHP5cl4BU4NToA7ct4hhBqsfP-ijcZ5sggu5O0B8XxmsPStHjLGqDNv4gUlBx3knaPw7MEb2I_vMeds7m2MuGrDWuF6Djpyi-kSHt3FPHFWKUZX42ImCiaoalhhbTQUbVvXleBHem1Cq6kwQsVK-vWfsSeep4SBN-HwwRMz_41"
+                src="/senhora2.jfif"
                 alt="Happy older patient"
                 className="w-full h-auto object-cover transform hover:scale-105 transition-transform duration-700"
               />
               <div className="absolute bottom-8 left-8 bg-white/95 backdrop-blur shadow-lg rounded-lg p-4 max-w-xs border-l-4 border-accent-gold">
-                <p className="text-primary font-serif italic text-lg">"Redescobri cores que eu nem sabia que existiam."</p>
-                <p className="text-gray-500 text-xs mt-2 uppercase tracking-wide font-bold">- Roberto M., Paciente de Catarata</p>
+                <p className="text-primary font-serif italic text-lg">"Consigo andar por tudo com a visão muito mais nítida"</p>
+                <p className="text-gray-500 text-xs mt-2 uppercase tracking-wide font-bold">- Dona Leda, Paciente de Catarata</p>
               </div>
             </div>
             <div className="absolute -top-6 -right-6 w-32 h-32 bg-accent-gold/10 rounded-full blur-3xl -z-10"></div>
