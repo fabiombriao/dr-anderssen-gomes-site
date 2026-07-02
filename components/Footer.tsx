@@ -1,6 +1,7 @@
 import React from 'react';
 import { Phone, BadgeCheck, ArrowRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
+import { trackLead } from '../lib/tracking';
 
 const Footer: React.FC = () => {
   return (
@@ -76,6 +77,9 @@ const Footer: React.FC = () => {
               const interest = interestSelect.options[interestSelect.selectedIndex].text;
               const message = `Olá! Me chamo ${name}, tenho ${age} anos e tenho interesse em ${interest}.`;
               const encodedMessage = encodeURIComponent(message);
+
+              trackLead({ name, phone, age, interest });
+
               window.open(`https://wa.me/5553999062207?text=${encodedMessage}`, '_blank');
             }}>
               <div className="grid md:grid-cols-2 gap-4">
